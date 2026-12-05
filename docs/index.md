@@ -3,7 +3,7 @@ layout: default
 ---
 # Managerial Interaction Public License
 
-Version 0.3 — draft
+Version 0.3
 
 Free to adopt. Free to implement. No certification required.
 

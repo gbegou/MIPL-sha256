@@ -2,7 +2,7 @@
 
 An open framework for sustainable, proportionate and accountable management.
 
-**Version 0.3 — draft.**
+**Version 0.3.**
 
 - [MIPL-P: Fundamental principles](docs/principles.md)
 - [MIPL-C: Credit-based regulation](docs/credit-system.md)

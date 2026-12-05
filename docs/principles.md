@@ -1,6 +1,6 @@
 # MIPL-P — Fundamental principles
 
-Version 0.3 — draft
+Version 0.3
 
 1. Finiteness: operational time and attention are finite.
 2. Proportionality: requests MUST be proportionate to expected benefit.
