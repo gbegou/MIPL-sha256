@@ -1,0 +1,7 @@
+<label>Version <select onchange="location.href=this.value">
+{% for version in site.data.versions %}
+{% assign target = '/index.html' %}
+{% if version.pages contains page.url %}{% assign target = page.url %}{% endif %}
+<option value="{{ site.version_root }}/{{ version.name }}{{ target }}"{% if version.name == site.release_version %} selected{% endif %}>{{ version.name }}</option>
+{% endfor %}
+</select></label>
