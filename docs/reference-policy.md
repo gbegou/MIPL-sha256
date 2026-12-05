@@ -1,4 +1,4 @@
-# Reference policy — v0.3 draft
+# Reference policy — v0.3
 
 Daily: 12 MIC; weekly: 45 MIC; annual: 1800 MIC. Daily renewal on working days.
 

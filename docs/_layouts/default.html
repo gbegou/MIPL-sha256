@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ page.title | default: site.title | escape }}</title>
+<style>body{font:17px/1.6 system-ui;max-width:900px;margin:2rem auto;padding:0 1rem}header{display:flex;justify-content:space-between;align-items:center}nav a{margin-right:1rem}table{border-collapse:collapse}td,th{border:1px solid #aaa;padding:.4rem}</style></head>
+<body><header><a href="{{ '/' | relative_url }}">MIPL</a>{% include version-selector.html %}</header>
+<nav>{% for p in site.pages %}{% if p.ext == '.md' %}<a href="{{ p.url | relative_url }}">{{ p.title | default: p.name | escape }}</a>{% endif %}{% endfor %}</nav>
+<main>{{ content }}</main></body></html>

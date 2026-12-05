@@ -1,6 +1,6 @@
 # MIPL-C — Credit-based regulation
 
-Version 0.3 — draft
+Version 0.3
 
 MIPL-C requires MIPL-P. Managerial Interaction Credits (MIC) represent the operational burden of requests. Each beneficiary has independent daily, weekly and annual balances shared across all requesting hierarchy levels. Each request debits all three balances. Allocations are limits, not targets.
 
